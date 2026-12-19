@@ -1,6 +1,6 @@
 # bobs_burger_quiz
 
-## This quiz is currently under construction. A new version is coming soon.
+## :construction: This quiz is currently under construction. A new version is coming soon.
 
 This is a short quiz about the Fox TV show, Bob's Burgers.
 It uses HTML, CSS, JavaScript and jQuery
