@@ -10,11 +10,34 @@ function App() {
     setQuizStarted(true)
   }
 
+  const [questionIndex, setQuestionIndex] = useState(0);
+
   if (quizStarted) {
+    const currentQuestion = STORE[questionIndex]
+
     return (
       <section id="center">
         <h1>Quiz Questions</h1>
-        {STORE[0].question}
+        <div>
+          <h2>{currentQuestion.question}</h2>
+          <ul>
+            {currentQuestion.answers.map((answer) => (
+              <button
+                key={answer}
+                onClick={() => {
+                  if (answer === currentQuestion.rightAnswer) {
+                    alert('Correct!')
+                  } else {
+                    alert('Incorrect!')
+                  }
+                  setQuestionIndex(questionIndex + 1)
+                }}
+              >
+                {answer}
+              </button>
+            ))}
+          </ul>
+        </div>
       </section>
     )
   }
