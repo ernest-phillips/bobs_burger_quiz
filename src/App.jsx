@@ -1,7 +1,7 @@
 
 import './App.css'
 import { useState } from 'react'
-import STORE from './questions'
+
 
 function App() {
   const [quizStarted, setQuizStarted] = useState(false)
@@ -17,27 +17,8 @@ function App() {
 
     return (
       <section id="center">
-        <h1>Quiz Questions</h1>
-        <div>
-          <h2>{currentQuestion.question}</h2>
-          <ul>
-            {currentQuestion.answers.map((answer) => (
-              <button
-                key={answer}
-                onClick={() => {
-                  if (answer === currentQuestion.rightAnswer) {
-                    alert('Correct!')
-                  } else {
-                    alert('Incorrect!')
-                  }
-                  setQuestionIndex(questionIndex + 1)
-                }}
-              >
-                {answer}
-              </button>
-            ))}
-          </ul>
-        </div>
+        //return Questions 
+         <Question />
       </section>
     )
   }
