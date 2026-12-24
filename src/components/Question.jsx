@@ -1,6 +1,5 @@
-import STORE from './src/questions.js'
+import STORE from '/src/questions.js'
 
-import Question from './components/Question'
 
 function SetQuestion({ questionIndex, setQuestionIndex }) {
   const currentQuestion = STORE[questionIndex]
