@@ -1,6 +1,7 @@
 
 import './App.css'
 import { useState } from 'react'
+import Question from './components/Question'
 
 
 function App() {
@@ -13,12 +14,13 @@ function App() {
   const [questionIndex, setQuestionIndex] = useState(0);
 
   if (quizStarted) {
-    const currentQuestion = STORE[questionIndex]
-
     return (
       <section id="center">
         //return Questions 
-         <Question />
+         <Question 
+          questionIndex={questionIndex}
+          setQuestionIndex={setQuestionIndex}
+         />
       </section>
     )
   }
